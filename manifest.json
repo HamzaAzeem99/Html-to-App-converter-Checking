@@ -1,0 +1,18 @@
+{
+  "short_name": "Speed Rush",
+  "name": "3D Speed Rush Car Game",
+  "description": "A high-speed 3D racing game built with Three.js",
+  "icons": [
+    {
+      "src": "car-icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "display": "standalone",
+  "orientation": "landscape"
+}
